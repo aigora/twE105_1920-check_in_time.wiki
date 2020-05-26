@@ -1,23 +1,24 @@
-Check in Time es un proyecto que se creó con el objetivo de elaborar un sistema para fichar empleados de una forma sencilla, intuitiva y eficaz. Además, lo que en primera instancia buscamos con este trabajo fue que, mediante el uso de ficheros, los usuarios tuviesen la opción de acceder a toda información necesaria: datos del empleado, historial de quien y en que momento ha fichado...
+"Check in Time" es un proyecto que se creó con el objetivo de elaborar un sistema para fichar empleados de una forma sencilla, intuitiva y eficaz. Además, lo que en primera instancia buscamos con este trabajo fue que mediante el uso de ficheros, el programa almacenase toda información necesaria: datos del empleado, historial de quien y en que momento ha fichado... Estos datos pueden ser consultados tanto abriendo los propios ficheros, como desde el mismo programa, a través de una serie de opciones limitadas por una clave que conozcan aquellos empleados que la empresa desee.
 
-Además, para facilitar la adaptación al usuario el programa ofrece la posibilidad de añadir un nuevo empleado completo en todo momento. De esta manera, si llegase un empleado nuevo a la empresa podría incluirse en el fichero que almacena los empleados junto a sus datos, de una forma inmediata.
+Además, para facilitar la adaptación al usuario el programa ofrece la posibilidad de añadir un nuevo empleado completo en todo momento. De esta manera, si llegase un empleado nuevo a la empresa podría incluirse en el fichero que almacena los empleados junto a todos sus datos, de una forma inmediata. Desde el momento en que este empleado se registra en el programa puede fichar como el resto de empleados.
 
-Entre los datos que se almacenan del usuario se encuentran: nombre, apellidos, edad y número de identificación de cuatro dígitos, propio de la empresa. Este último no solo sirve para identificar al empleado, también aporta información sobre su situación en la empresa ___**AQUÍ LO DEL SALARIO**__
+En el programa se utilizan 3 ficheros distintos. El primero es un fichero denominado "empleados.txt" Entre los datos que se almacenan en este fichero se encuentran: nombre, apellidos, edad y número de identificación de cuatro dígitos, propio de la empresa. 
+El segundo fichero es un fichero denominado "auxiliar.txt", fichero en el que tan solo se almacenan el nombre y el número de identificación de cada uno de los empleados. El principal uso de este fichero es en la función fichar.
+El último fichero, denominado "hoja_fichar" almacena los datos no personales del empleado y los datos relativos al día y el momento de fichar.
 
--funcionalidades. Añadir imagenes de la consola. Agregar empleados (se crea una ficha de empleado completa, se pueden agregar varios empleados de una vez...), almacenarlos en un archivo de texto y a su vez poder mostrarlos en pantalla con la funcion lista de empleados
+Las funcionalidades principales del programa son:(Imagen del menú principal)
 
--funcionalidades. Añadir imágenes de la consola. Consultar los datos en cualquier momento, se pueden abrir ficheros con la informacion de los empleados, se puede consultar el historial completo de los fichajes, o se puede consultar por día, o semana.
+-Fichar. En esta función se le pide al usuario 
+
+-Agregar empleados. Se crea una ficha de empleado completa, con todos los datos mencionados anteriormente. Se pueden agregar tantos empleados como el usuario quiera, de una sola vez. Los empleados son almacenados en el archivo de texto "empleados.txt". (Imagen de la pantalla)
+
+-Lista de empleados. Cualquier usuario con el código de gerente puede acceder a la información contenida en el fichero "empleados.txt". Se imprimen por pantalla los datos de todos los empleados almacenados en este fichero. (Imagen de la pantalla)
+
+-Consultar datos del día o del mes. Existen dos funciones que permiten a cualquier usuario con el código de gerente los datos de los empleados que ficharon en un periodo de tiempo determinado. Entre estos datos se recogen nombre, número de identificación, día, mes y hora en qué este usuario ha fichado en dicho periodo de tiempo. Estos periodos de tiempos determinados se clasifican en dos tipos: día y mes. (Imagen de la pantalla)
+
+-Consultar salario de un empleado. La última funcionalidad del programa es la consulta del salario de cada empleado. Los cálculos de esta función se realizan en función del departamento al que pertenezca el empleado y de las horas extra que haya realizado. (Imagen del código)
 
 
-Explicación sobre las funciones implementadas: Como funciones principales están agregar empleado y fichar***Y A LO MEJOR LAS DE CONSULTAR O LISTA DE EMPLEADOS***. Explicar brevemente el funcionamiento de cada una y el porqué de la organizcacion. Por ejemplo, en la función de agregar empleado, como entrada tenemos tantas estructura empleados como nuevos empleados se quieran añadir y el numero de esas estructuras empleados. Esto simplifica la función... Se añade la información a dos ficheros distintos, en uno la información es parcial porque uno se usará para fichar y solo necesta... y el otro sirve para...
-
-Lo mismo con 
-
-el resto de 
-
-funciones
-
-(con las secundarias menos detallado, objetivo y ya)
 
 //Incluir fragmentos de código o capturas en las explicaciones.
 
