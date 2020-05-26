@@ -8,15 +8,24 @@ El último fichero, denominado "hoja_fichar" almacena los datos no personales de
 
 Las funcionalidades principales del programa son:(Imagen del menú principal)
 
--Fichar. En esta función se le pide al usuario 
+-Fichar. En esta función se le pide al usuario que ingrese un número de identificación. Con ese número de identificación se detecta al usuario, al que se le pide que ingrese fecha y hora. Estos datos se almacenan en el fichero "hoja_fichar.txt".
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/fichar.png)
 
--Agregar empleados. Se crea una ficha de empleado completa, con todos los datos mencionados anteriormente. Se pueden agregar tantos empleados como el usuario quiera, de una sola vez. Los empleados son almacenados en el archivo de texto "empleados.txt". (Imagen de la pantalla)
 
--Lista de empleados. Cualquier usuario con el código de gerente puede acceder a la información contenida en el fichero "empleados.txt". Se imprimen por pantalla los datos de todos los empleados almacenados en este fichero. (Imagen de la pantalla)
+-Agregar empleados. Se crea una ficha de empleado completa, con todos los datos mencionados anteriormente. Se pueden agregar tantos empleados como el usuario quiera, de una sola vez. Los empleados son almacenados en el archivo de texto "empleados.txt". 
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/empleado.png)
 
--Consultar datos del día o del mes. Existen dos funciones que permiten a cualquier usuario con el código de gerente los datos de los empleados que ficharon en un periodo de tiempo determinado. Entre estos datos se recogen nombre, número de identificación, día, mes y hora en qué este usuario ha fichado en dicho periodo de tiempo. Estos periodos de tiempos determinados se clasifican en dos tipos: día y mes. (Imagen de la pantalla)
 
--Consultar salario de un empleado. La última funcionalidad del programa es la consulta del salario de cada empleado. Los cálculos de esta función se realizan en función del departamento al que pertenezca el empleado y de las horas extra que haya realizado. (Imagen del código)
+-Lista de empleados. Cualquier usuario con el código de gerente puede acceder a la información contenida en el fichero "empleados.txt". Se imprimen por pantalla los datos de todos los empleados almacenados en este fichero. 
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/lista.png)
+
+
+-Consultar datos del día o del mes. Existen dos funciones que permiten a cualquier usuario con el código de gerente los datos de los empleados que ficharon en un periodo de tiempo determinado. Entre estos datos se recogen nombre, número de identificación, día, mes y hora en qué este usuario ha fichado en dicho periodo de tiempo. Estos periodos de tiempos determinados se clasifican en dos tipos: día y mes. 
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/datos.png)
+
+
+-Consultar salario de un empleado. La última funcionalidad del programa es la consulta del salario de cada empleado. Los cálculos de esta función se realizan en función del departamento al que pertenezca el empleado y de las horas extra que haya realizado. 
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/salario.png)
 
 
 
