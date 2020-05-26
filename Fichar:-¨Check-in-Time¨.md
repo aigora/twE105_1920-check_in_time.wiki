@@ -17,6 +17,7 @@ Las funcionalidades principales del programa son:(Imagen del menú principal)
 
 
 -Lista de empleados. Cualquier usuario con el código de gerente puede acceder a la información contenida en el fichero "empleados.txt". Se imprimen por pantalla los datos de todos los empleados almacenados en este fichero. 
+
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/lista.png)
 
 
