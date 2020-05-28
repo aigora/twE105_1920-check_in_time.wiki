@@ -37,10 +37,20 @@ Explicar los ficheros utilizados, formato de almacenamiento de los datos en su i
 
 A continuación se explicarán las funciones que están implementadas en el programa.
 
--Función copia: es una función que se utiliza para copiar el texto escrito en la estructura empl[i].nombres y escribirlo en la cadena de caracteres temp[].
+-Función copia: es una función que se utiliza para copiar el texto escrito en la estructura empl[i].nombres y escribirlo en la cadena de caracteres "temp".
 
-![](images/Funcion copia.jpg)
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20copia.png)
+
+-Función variar: es una función que se usa junto a función copia, y que sirve para vaciar la cadena de caracteres "temp"
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20vaciar.png)
+
+-Función fichar: Esta es una función que sirve para escribir en el fichero "hoja_fichar" el día del mes, el nombre del empleado, el N de identificación, la hora y finalmente la fecha entre paréntesis.
+
+Lo primero que hace la función es abrir los ficheros "auxiliar.txt" y "hoja_fichar.txt" para comprobar si se abren correctamente. A continuación, se lee el número de líneas que tiene "auxiliar.txt" y se pone el cursor al inicio del fichero. Luego reservamos espacio en la memoria, vaciamos "temp" y escribimos una lista del nombre de los empleados con su identificación. Finalmente te pide tu número de identificación y te reconoce, te pide la hora y la fecha para fichar, escribe todos esos datos en el fichero "hoja_fichar.txt" y cierra los dos ficheros
 
 
 
-
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20fichar%201.png)
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20fichar%202.png)
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20fichar%203.png)
