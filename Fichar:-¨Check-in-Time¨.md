@@ -37,4 +37,10 @@ Explicar los ficheros utilizados, formato de almacenamiento de los datos en su i
 
 A continuación se explicarán las funciones que están implementadas en el programa.
 
+-Función copia: es una función que se utiliza para copiar el texto escrito en la estructura empl[i].nombres y escribirlo en la cadena de caracteres temp[].
+
+![](images/Funcion copia.jpg)
+
+
+
 
