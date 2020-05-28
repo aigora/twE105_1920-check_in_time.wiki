@@ -67,7 +67,7 @@ Lo que hace la función es abrir el fichero "empleados.txt" y leer cada línea (
 
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20list_empl.png)
 
--_Funciones conultar día y consultar mes_: son dos funciones que nos permiten ver quién ha fichado hoy o este mes.
+-_Funciones consultar día y consultar mes_: son dos funciones que nos permiten ver quién ha fichado hoy o este mes.
 
 lo que hacen ambas funciones es abrir el fichero "hoja_fichar.txt" y ver las coincidencias entre día de hoy (en el caso de la función consultar mes es lo mismo solo que la coincidencia se aplica al mes) y el día en el que el empleado fichó, si son iguales imprime en pantalla los datos del empleado.
 
