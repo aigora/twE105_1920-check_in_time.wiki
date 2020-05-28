@@ -41,7 +41,7 @@ A continuación se explicarán las funciones que están implementadas en el prog
 
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20copia.png)
 
--_Función variar_: es una función que se usa junto a función copia, y que sirve para vaciar la cadena de caracteres "temp"
+-_Función vaciar_: es una función que se usa junto a función copia, y que sirve para vaciar la cadena de caracteres "temp"
 
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20vaciar.png)
 
