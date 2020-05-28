@@ -54,3 +54,41 @@ Lo primero que hace la función es abrir los ficheros "auxiliar.txt" y "hoja_fic
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20fichar%201.png)
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20fichar%202.png)
 ![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20fichar%203.png)
+
+-Función agregar empleado: es una función que sirve para meter datos de los trabajadores en el sistema.
+
+Lo que hace la función es abrir los ficheros "auxiliar.txt" y "empleados.txt" y pedir al usuario que introduzca su nombre, apellidos, edad y número de identificación. Escribe todos estos datos en "empleados.txt" separados por un espacio y en "auxiliar.txt" escribe el nomre y la identificación separadas por un guión.
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20agr_empl.png)
+
+-Función lista de empleados: Es una función que te muestra la lista con todos los datos mencionados anteriormente (nombre, apellidos, edad y número de identificación) de cada trabajador.
+
+Lo que hace la función es abrir el fichero "empleados.txt" y leer cada línea (1 línea por trabajador) para luego imprimir sus datos en forma de tabla de esta manera: Nombre Apellidos (Edad)--> identificación.
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20list_empl.png)
+
+-Funciones conultar día y consultar mes son dos funciones que nos permiten ver quién ha fichado hoy o este mes.
+
+lo que hacen ambas funciones es abrir el fichero "hoja_fichar.txt" y ver las coincidencias entre día de hoy (en el caso de la función consultar mes es lo mismo solo que la coincidencia se aplica al mes) y el día en el que el empleado fichó, si son iguales imprime en pantalla los datos del empleado.
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20Con_Dia.png)
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/Funcion%20Con_Mes.png)
+
+En esta sección vamos a explicar los ficheros que se utilizan.
+
+-"empleados.txt" es un fichero en el que se guardan los datos de todos los empleados de esta forma: nombre apellidos edad N_identificación. Este fichero se usa pricipalmente para la función lista de empleados.
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/fich_emp.png)
+
+-"hoja_fichar.txt" es un fichero en el que se escribe: "fecha" El empleado "Nombre" con numero de identificación "N_identificación" ha fichado a las "Hora" ("fecha"). Se utiliza para la función fichar y para las dos funciones de consultar.
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/fich_fich.png)
+
+-"auxiliar.txt" es una función que tiene escrita las datos del nombre y el número de identificación separados por un guión: "Nombre"-"N_identificación". Esta función se utiliza en la función fichar, agregar empleados y las funciones de consultar día y consultar mes.
+
+![](https://github.com/aigora/twE105_1920-check_in_time/blob/master/images/fich_aux.png)
+
+
+
+
+
