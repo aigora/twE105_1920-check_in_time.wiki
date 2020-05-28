@@ -33,3 +33,8 @@ Las funcionalidades principales del programa son:(Imagen del menú principal)
 //Incluir fragmentos de código o capturas en las explicaciones.
 
 Explicar los ficheros utilizados, formato de almacenamiento de los datos en su interio, utilidad, y cómo se realiza el acceso a los datos que contienen.
+
+
+A continuación se explicarán las funciones que están implementadas en el programa.
+
+
